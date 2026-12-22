@@ -1,0 +1,70 @@
+{
+  "at": "2026-10-14T23:52:10.940Z",
+  "node": "v24.19.0",
+  "platform": "linux",
+  "results": [
+    {
+      "name": "Keyless API starts / v2 health",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "No keys configured; no automatic model/provider test",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "API cache-control no-store",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Production index serves LiveDub",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Production CSP permits local media blob and blocks inline scripts",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Compiled workspace includes real media/caption pipeline",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Host rebinding rejected",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Cross-site origin rejected",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Missing CSRF rejected",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Session key accepted without echo",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Capabilities and bundle redact session secret",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    },
+    {
+      "name": "Cloud audio cannot run without explicit consent",
+      "status": "PASS",
+      "kind": "real local HTTP; no inference"
+    }
+  ],
+  "realProviderInference": "NOT EXECUTED",
+  "windowsModels": "NOT EXECUTED",
+  "nativeBrowserCapture": "NOT EXECUTED"
+}

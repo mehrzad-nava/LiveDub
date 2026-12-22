@@ -1,0 +1,4 @@
+import type { SessionState } from '../../../../shared/types';
+export const transitions: Record<SessionState, SessionState[]> = { idle: ['selecting','stopped'], selecting: ['validating','idle','failed','stopped'], validating: ['connecting','failed','stopped'], connecting: ['listening','reconnecting','failed','stopped'], listening: ['translating','reconnecting','failed','stopped'], translating: ['listening','reconnecting','failed','stopped'], reconnecting: ['listening','reconnecting','failed','stopped'], stopped: ['selecting','idle','failed'], failed: ['selecting','stopped','idle'] };
+export function canTransition(from: SessionState, to: SessionState) { return from === to || transitions[from].includes(to); }
+export function activeState(state: SessionState) { return !['idle','stopped','failed'].includes(state); }

@@ -1,16 +1,19 @@
 # LiveDub vNext 2.0
 
+> [!NOTE]
+> **Experimental / Vibe-Coded Project:** This repository is a **100% vibe-coded project** created purely for testing, prototyping, and exploring AI-assisted development workflows. It is not a hand-crafted production codebase—code structure, formatting, and edge cases reflect rapid AI-driven experimentation.
+
 A personal localhost app for understanding educational media in Persian or English. The existing React/TypeScript/Vite/Express application is extended in place. Subtitles are independent of dubbing, Gemini and voice installation.
 
 **Validation boundary:** automated caption/lifecycle/security tests and actual loopback HTTP smoke checks passed in Linux. Windows setup, model inference, real cloud calls, native Chrome/Edge capture, PiP and audible voices have NOT been executed. Implemented does not mean measured translation quality or real-time performance. See [test report](docs/TEST-REPORT.md), [capabilities](docs/CAPABILITIES.md) and [manual QA](docs/MANUAL-QA.md).
 
 ## Start on Windows
 
-Install Node 24 LTS (or supported Node >=22.12), then run from the extracted project root:
+Install Node 24 LTS (or supported Node >=22.12), clone the repository, and run from the project root:
 
 ```powershell
-Expand-Archive .\LiveDub-vNext.zip -DestinationPath .\LiveDub-vNext
-Set-Location .\LiveDub-vNext\livedub
+git clone <repository-url>
+Set-Location .\LiveDub
 npm install
 npm run doctor
 npm run dev
@@ -20,7 +23,7 @@ Open http://127.0.0.1:5173 in desktop Chrome/Edge. No `.env`, API key, Google ac
 
 ## Keyless local subtitles
 
-Install official Python **3.11 x64 with the py launcher**. Stop the app while installing. Read [local models and licenses](docs/LOCAL-MODELS.md) before opting in. The Whisper base assets are approximately 148 MB; Python/CPU Torch/Argos dependencies and language packages add substantial disk use. No model is inside this ZIP.
+Install official Python **3.11 x64 with the py launcher**. Stop the app while installing. Read [local models and licenses](docs/LOCAL-MODELS.md) before opting in. The Whisper base assets are approximately 148 MB; Python/CPU Torch/Argos dependencies and language packages add substantial disk use. No model is bundled in this repository.
 
 **Blocker to review:** the official Argos en→fa/fa→en package URLs are listed, but Persian model license, publisher size and publisher hash could not be verified. Code licensing does not establish model licensing. The installer therefore requires a separate acknowledgement; it does not describe these archives as publisher-verified. If those terms are unacceptable, use already licensed local packages or an eligible online provider.
 
